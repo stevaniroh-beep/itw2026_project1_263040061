@@ -1,3 +1,10 @@
+:root {
+    --color-navy: #0f172a;
+    --color-cyan: #38bdf8;
+    --color-page: #f4f4f4;
+    --color-text: #222;
+    --font-main: Arial, sans-serif;
+}
 /* CSS DASAR */
 * {
     margin: 0;
@@ -10,10 +17,11 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #222;
+    font-family: var(--font-main);
+    background-color: var(--color-page); 
+    color: var(--color-text);
     line-height: 1.6;
+   
 }
 
 /* HEADER DAN NAVBAR */
@@ -29,11 +37,32 @@ nav {
     align-items: center;
 }
 
-nav h2 {
+.brand {
     color: #38bdf8;
     font-size: 24px;
     font-weight: bold;
 }
+
+.menu-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.menu-button {
+    display: none;
+}    
+
+.bar {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #f8fafc;
+}
+
+    
 
 nav ul {
     list-style: none;
@@ -173,10 +202,11 @@ img {
 @media (max-width: 700px) {
     #about {
         padding: 56px 8%;
+        grid-template-columns: 1fr;
     }
 
     .about-container ul {
-        grid: template columns 1fr;;
+        grid-template-columns: 1fr;
     }
 }
 
@@ -300,5 +330,49 @@ img {
     #project {
         padding: 56px 8%;
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .menu-button {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding: 8px;
+        cursor: pointer;
+    }
+
+    nav ul {
+        flex-basis: 100%;
+        flex-direction: column;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: max-height 300ms ease, opacity 300ms ease,
+            transform 300ms ease, visibility 0s linear 300ms;
+    }
+
+    nav ul a {
+        display: block;
+        padding: 8px 0;
+    }
+
+    #menu-toggle:checked ~ ul {
+        max-height: 20rem;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        transition-delay: 0s;
     }
 }
