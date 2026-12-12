@@ -375,4 +375,51 @@ img {
         transform: translateY(0);
         transition-delay: 0s;
     }
+
+        #home {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: auto;
+        padding: 56px 8%;
+        gap: 32px;
+    }
+
+    #home .hero-text h1 {
+        font-size: clamp(2rem, 8vw, 2.6rem);
+    }
+
+    #home img {
+        width: min(280px, 100%) !important;
+        height: auto !important;
+        aspect-ratio: 1;
+        justify-self: center;
+    }
+}
+
+@keyframes hero-enter {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#home .hero-text {
+    animation: hero-enter 700ms ease-out both;
+}
+
+.project-card,
+.skills-card,
+.project-card a {
+    transition: transform 250ms ease, box-shadow 250ms ease,
+        background-color 250ms ease;
+}
+
+.project-card:hover,
+.skills-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 15%);
 }
