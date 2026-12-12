@@ -265,6 +265,19 @@ img {
     .skills-container {
         grid-template-columns: 1fr;
     }
+
+    #project {
+        padding: 56px 8%;
+        grid-template-columns: 1fr;
+    }
+
+    #contact {
+        padding: 56px 8%;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* PROJECT SECTION */
@@ -282,7 +295,7 @@ img {
     margin-bottom: 12px;
     color: #38bdf8;
     font-size: 32px;
-    text-align:center
+    text-align: center;
 }
 
 .project-card {
@@ -331,6 +344,77 @@ img {
         padding: 56px 8%;
         grid-template-columns: 1fr;
     }
+}
+
+/* CONTACT SECTION */
+#contact {
+    padding: 80px 8%;
+    background-color: #f4f4f4;
+    color: #222;
+    text-align: center;
+}
+
+#contact h2 {
+    margin-bottom: 12px;
+    color: #0f172a;
+    font-size: 32px;
+}
+
+#contact > p {
+    margin-bottom: 32px;
+    color: #475569;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-info a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 24px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #0f172a;
+    text-decoration: none;
+    transition: transform 250ms ease, border-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.contact-info a:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 20px rgb(15 23 42 / 12%);
+}
+
+.contact-info span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.contact-info strong {
+    color: #0f172a;
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+footer {
+    padding: 24px 8%;
+    border-top: 1px solid #334155;
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+footer p + p {
+    margin-top: 4px;
+    color: #94a3b8;
 }
 
 @media (max-width: 700px) {
