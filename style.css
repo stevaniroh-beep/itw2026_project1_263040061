@@ -507,3 +507,43 @@ footer p + p {
     transform: translateY(-4px);
     box-shadow: 0 8px 20px rgb(0 0 0 / 15%);
 }
+
+.skills-card {
+    text-align: center;
+}
+
+.skill-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.skill-icon svg {
+    width: 38px;
+    height: 38px;
+    fill: currentColor;
+}
+
+.html-icon {
+    color: #e34f26;
+    background-color: #fff1ed;
+}
+
+.css-icon {
+    color: #1572b6;
+    background-color: #edf7ff;
+}
+
+.code-icon {
+    color: #7c3aed;
+    background-color: #f3efff;
+}
+
+.project-card:hover,
+.skills-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 15%);
+}
