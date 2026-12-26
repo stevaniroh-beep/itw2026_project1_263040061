@@ -38,9 +38,10 @@ nav {
 }
 
 .brand {
-    color: #38bdf8;
+    color: lightskyblue ;
     font-size: 24px;
     font-weight: bold;
+    text-shadow: 5px 5px 5px red;
 }
 
 .menu-toggle {
@@ -213,20 +214,20 @@ img {
 /* SKILLS SECTION */
 #skills {
     padding: 80px 8%;
-    background-color: #f4f4f4;
+    background-color:#0f172a;
     color: #222;
     text-align: center;
 }
 
 #skills h2 {
     margin-bottom: 12px;
-    color: #0f172a;
+    color: #38bdf8;
     font-size: 32px;
 }
 
 #skills p {
     margin-bottom: 32px;
-    color: #475569;  
+    color: #ffffff !important;  
 }
 
 .skills-container {
@@ -253,7 +254,7 @@ img {
 }
 
 .skills-card p {
-    color: #475569;
+    color: #ffffff !important;
     line-height: 1.7;
 }
 
@@ -349,7 +350,7 @@ img {
 /* CONTACT SECTION */
 #contact {
     padding: 80px 8%;
-    background-color: #f4f4f4;
+    background-color: #0f172a;
     color: #222;
     text-align: center;
 }
@@ -380,7 +381,7 @@ img {
     padding: 24px 16px;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
-    background-color: #fff;
+    background-color: #cbd5e1;
     color: #0f172a;
     text-decoration: none;
     transition: transform 250ms ease, border-color 250ms ease,
