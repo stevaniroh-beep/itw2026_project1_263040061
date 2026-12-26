@@ -118,6 +118,36 @@ nav ul li a:hover {
     max-width: 550px;
 }
 
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgb(56 189 248 / 25%);
+}
+
+
+
 #home img {
     width: 280px !important;
     border-radius: 50%;
@@ -325,6 +355,29 @@ img {
     margin-bottom: 12px;
 }
 
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 2px solid #38bdf8;
+    border-radius: 6px;
+    color: #0f172a;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.project-link:hover {
+    background-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
 .project-card a {
     color: #0f172a;
     text-decoration: none;
@@ -363,7 +416,7 @@ img {
 
 #contact > p {
     margin-bottom: 32px;
-    color: #475569;
+    color: #ffffff;
 }
 
 .contact-info {
@@ -507,6 +560,29 @@ footer p + p {
 .skills-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 20px rgb(0 0 0 / 15%);
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 2px solid #38bdf8;
+    border-radius: 6px;
+    color: #0f172a;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 250ms ease, background-color 250ms ease;
+}
+
+.project-link:hover {
+    background-color: #38bdf8;
+    transform: translateY(-2px);
 }
 
 .skills-card {
